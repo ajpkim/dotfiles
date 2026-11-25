@@ -33,7 +33,7 @@ alias mon="$HOME/.local/bin/arrange-monitor-workspaces.sh"
 alias e='emacsclient --create-frame'
 alias et='emacsclient -nw'
 alias ke='emacsclient -e "(kill-emacs)"'
-alias se='emacs --daemon'
+alias se='(ulimit -n 10240 && emacs --daemon)'
 alias de='find . -name "*~" -type f -delete'  # remove emacs backups
 
 ######################################################################
@@ -44,27 +44,5 @@ alias excel='open -a "Microsoft Excel"'
 alias py='python3'
 alias ipy='ipython'
 alias jp='jupyter-notebook'
-
-######################################################################
-## Hawks
-######################################################################
-alias 404='cd $HOME/code/hawks404'
-alias bbadmin='cd $HOME/code/bbadmin'
-alias bbauth='cd $HOME/code/bbauth'
-alias bbcli='cd $HOME/code/bbcli'
-alias bbops='cd $HOME/code/bbops'
-alias bbpy='cd $HOME/code/bbpy'
-alias bbr='cd $HOME/code/bbr'
-alias catapult='cd $HOME/code/catapult'
-alias contracts='cd $HOME/code/nbacontracts'
-alias dev='cd $HOME/dev'
-alias dx='cd $HOME/code/draft-express'
-alias nbastats='cd $HOME/code/nbastats'
-alias noah='cd $HOME/code/noah'
-alias notebooks='cd $HOME/code/notebooks'
-alias realgm='cd $HOME/code/realgm'
-alias ss='cd $HOME/code/second-spectrum'
-alias vald='cd $HOME/code/vald'
-
-alias gcp-cred="$HOME/dev/gcp-cred.sh"
-alias mongo="cd $HOME/data/mongodb"
+alias aero='open -a ~/Applications/AeroSpace.app'
+alias md="open -a MarkEdit"

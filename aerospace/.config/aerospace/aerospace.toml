@@ -9,7 +9,9 @@ config-version = 2
 # You can use it to add commands that run after AeroSpace startup.
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
 after-startup-command = [
-   'exec-and-forget emacs --daemon',
+   # launchd's default soft fd limit is 256; Emacs's kqueue file-notify uses
+   # one fd per watched dir and refuses past (limit - 50), which kills eglot.
+   'exec-and-forget /bin/sh -c "ulimit -n 10240 && exec emacs --daemon"',
    'exec-and-forget ~/.local/bin/arrange-monitor-workspaces.sh'
 ]
 

@@ -75,9 +75,16 @@
          ("C-c m a" . mc/mark-all-like-this)
          ("C-c m r" . mc/mark-all-in-region)
          ("C-c m R" . mc/mark-all-in-region-regexp))
-  :config
-  ;; Make <return> insert a newline and multiple-cursors-mode can still be disabled with C-g.
-  (define-key mc/keymap (kbd "<return>") nil))
+  :init
+  ;; mixed-pitch-mode sets a bar cursor in org buffers, which makes mc draw
+  ;; fake cursors as literal "|" strings in the terminal. Use block cursors.
+  (setq mc/match-cursor-style nil)
+  ;; Not :config -- that waits on the `multiple-cursors' feature, but the
+  ;; autoloaded commands (e.g. mc/edit-lines) only load `multiple-cursors-core',
+  ;; so :config never runs.
+  (with-eval-after-load 'multiple-cursors-core
+    ;; Make <return> insert a newline and multiple-cursors-mode can still be disabled with C-g.
+    (define-key mc/keymap (kbd "<return>") nil)))
 
 
 ;; Nice visual when the screen scolls which helps locate the point

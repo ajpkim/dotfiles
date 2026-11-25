@@ -1,0 +1,36 @@
+######################################################################
+## aliases
+######################################################################
+alias 404='cd $HOME/code/hawks404'
+alias bbadmin='cd $HOME/code/bbadmin'
+alias bbauth='cd $HOME/code/bbauth'
+alias bbcli='cd $HOME/code/bbcli'
+alias bbops='cd $HOME/code/bbops'
+alias bbpy='cd $HOME/code/bbpy'
+alias bbr='cd $HOME/code/bbr'
+alias catapult='cd $HOME/code/catapult'
+alias contracts='cd $HOME/code/nbacontracts'
+alias dev='cd $HOME/dev'
+alias dx='cd $HOME/code/draft-express'
+alias nbastats='cd $HOME/code/nbastats'
+alias noah='cd $HOME/code/noah'
+alias notebooks='cd $HOME/code/notebooks'
+alias realgm='cd $HOME/code/realgm'
+alias ss='cd $HOME/code/second-spectrum'
+alias smart='cd $HOME/code/smart'
+alias sportradar='cd $HOME/code/sportradar'
+alias svclib='cd $HOME/code/svclib'
+alias vald='cd $HOME/code/vald'
+
+alias gcp-cred="$HOME/dev/gcp-cred.sh"
+alias mongo="cd $HOME/data/mongodb"
+
+
+######################################################################
+## env vars
+######################################################################
+export NBA_League_ID="00"
+export NBA_League_ID_GL="20"
+
+export SS_League_ID_NBA=e9c95def-f1ca-46ae-87a9-4705ea08aed9
+export SS_League_ID_GL=90bd8564-6411-4208-8e28-4cd980944cbf

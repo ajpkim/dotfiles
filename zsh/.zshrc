@@ -61,6 +61,13 @@ if [[ -f "$HOME/.zsh_aliases" ]]; then
 fi
 
 ##################################################
+# Hawks
+##################################################
+if [[ -f "$HOME/.zsh_hawks" ]]; then
+  source "$HOME/.zsh_hawks"
+fi
+
+##################################################
 # pyenv
 ##################################################
 
@@ -82,3 +89,12 @@ fpath=(/Users/akim/.docker/completions $fpath)
 autoload -Uz compinit
 compinit
 # End of Docker CLI completions
+
+
+##################################################
+# databases
+##################################################
+export DYLD_LIBRARY_PATH=/opt/homebrew/lib
+
+# Added by T3 Code
+export PATH="$PATH:$HOME/.local/bin"

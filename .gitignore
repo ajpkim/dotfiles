@@ -1,0 +1,6 @@
+# App data written through the stowed ~/.local symlink
+/apple-scripts/.local/share/
+/apple-scripts/.local/state/
+
+# Machine-local T3 launcher
+/apple-scripts/.local/bin/t3

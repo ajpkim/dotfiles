@@ -9,7 +9,7 @@ try
     end if
 
     tell application id "com.googlecode.iterm2"
-        create window with default profile command "emacsclient -nw"
+        create window with default profile command "/opt/homebrew/bin/emacsclient -nw"
         activate
     end tell
 
