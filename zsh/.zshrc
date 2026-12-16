@@ -98,3 +98,13 @@ export DYLD_LIBRARY_PATH=/opt/homebrew/lib
 
 # Added by T3 Code
 export PATH="$PATH:$HOME/.local/bin"
+
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/Users/alexkim/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/alexkim/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/Users/alexkim/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/alexkim/google-cloud-sdk/completion.zsh.inc'; fi
+
+# Treat / . - _ etc. as word boundaries for option+delete and ctrl+w, like bash
+autoload -U select-word-style
+select-word-style bash

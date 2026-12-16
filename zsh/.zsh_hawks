@@ -1,31 +1,30 @@
 ######################################################################
 ## aliases
 ######################################################################
-alias 404='cd $HOME/code/hawks404'
-alias bbadmin='cd $HOME/code/bbadmin'
-alias bbauth='cd $HOME/code/bbauth'
-alias bbcli='cd $HOME/code/bbcli'
-alias bbdocs='cd $HOME/code/bbdocs'
-alias bbops='cd $HOME/code/bbops'
-alias bbpy='cd $HOME/code/bbpy'
-alias bbr='cd $HOME/code/bbr'
-alias catapult='cd $HOME/code/catapult'
-alias contracts='cd $HOME/code/nbacontracts'
-alias dev='cd $HOME/dev'
-alias dx='cd $HOME/code/draft-express'
-alias nbastats='cd $HOME/code/nbastats'
-alias noah='cd $HOME/code/noah'
+alias 404='cd $HOME/code/ts/hawks404'
+alias bbadmin='cd $HOME/code/go/bbadmin'
+alias bbauth='cd $HOME/code/go/bbauth'
+alias bbcli='cd $HOME/code/go/bbcli'
+alias bbdocs='cd $HOME/code/go/bbdocs'
+alias bbops='cd $HOME/code/go/bbops'
+alias bbpy='cd $HOME/code/go/bbpy'
+alias bbr='cd $HOME/code/go/bbr'
+alias catapult='cd $HOME/code/go/catapult'
+alias contracts='cd $HOME/code/go/nbacontracts'
+alias dx='cd $HOME/code/go/draft-express'
+alias gocode='cd $HOME/code/go'
+alias nbastats='cd $HOME/code/go/nbastats'
+alias noah='cd $HOME/code/go/noah'
 alias notebooks='cd $HOME/code/notebooks'
-alias realgm='cd $HOME/code/realgm'
-alias ss='cd $HOME/code/second-spectrum'
-alias smart='cd $HOME/code/smart'
-alias sportradar='cd $HOME/code/sportradar'
-alias svclib='cd $HOME/code/svclib'
-alias vald='cd $HOME/code/vald'
+alias realgm='cd $HOME/code/go/realgm'
+alias ss='cd $HOME/code/go/second-spectrum'
+alias smart='cd $HOME/code/go/smart'
+alias sportradar='cd $HOME/code/go/sportradar'
+alias svclib='cd $HOME/code/go/svclib'
+alias vald='cd $HOME/code/go/vald'
 
 alias gcp-cred="$HOME/dev/gcp-cred.sh"
-alias mongo="cd $HOME/data/mongodb"
-
+alias mongo="cd $HOME/dev/mongo"
 
 ######################################################################
 ## env vars
